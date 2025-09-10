@@ -1,0 +1,310 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vanisha Banu M— Portfolio</title>
+  <meta name="description" content="Personal portfolio showcasing projects, skills and contact information." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    /* Reset & base -------------------------------------------------- */
+    :root{
+      --bg: #0f1724; /* dark navy */
+      --card: #0b1220;
+      --muted: #9aa4b2;
+      --accent: #7c5cff;
+      --glass: rgba(255,255,255,0.04);
+      --glass-2: rgba(255,255,255,0.02);
+      --maxw: 1100px;
+      --radius: 14px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+      background: linear-gradient(180deg,var(--bg),#06111b 60%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:32px 16px;
+      display:flex;
+      justify-content:center;
+    }
+    .container{
+      width:100%;
+      max-width:var(--maxw);
+    }/* Header ------------------------------------------------------- */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+  margin-bottom:28px;
+}
+.brand{
+  display:flex;gap:12px;align-items:center
+}
+.logo{
+  width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#2ab7f5);
+  display:grid;place-items:center;font-weight:700;color:#04111a;box-shadow:0 6px 20px rgba(0,0,0,0.6);
+}
+nav{display:flex;gap:14px;align-items:center}
+a.btn{
+  text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600;color:var(--muted);background:transparent;border:1px solid rgba(255,255,255,0.03)
+}
+a.btn.primary{background:linear-gradient(90deg,var(--accent),#2ab7f5);color:#04111a;border:none}
+
+/* Hero --------------------------------------------------------- */
+.hero{
+  display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;margin-bottom:30px
+}
+.hero-left{
+  padding:28px;border-radius:var(--radius);background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);
+  box-shadow:0 8px 40px rgba(2,6,23,0.6);
+}
+h1{font-size:28px;margin:0 0 8px}
+h1 .accent{background:linear-gradient(90deg,var(--accent),#2ab7f5);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);margin-bottom:18px}
+.cta-row{display:flex;gap:12px}
+
+/* Card on right ------------------------------------------------ */
+.profile-card{background:var(--card);border-radius:18px;padding:20px;display:flex;gap:12px;align-items:center}
+.avatar{width:88px;height:88px;border-radius:14px;background:linear-gradient(180deg,#11314b,#0b1b2b);display:grid;place-items:center;font-weight:700}
+.profile-info small{color:var(--muted)}
+
+/* Sections ----------------------------------------------------- */
+section{margin-bottom:26px}
+.section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.grid{display:grid;gap:18px}
+
+/* Projects ----------------------------------------------------- */
+.projects{grid-template-columns:repeat(2,1fr)}
+.project{
+  background:linear-gradient(180deg,var(--glass),var(--glass-2));padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)
+}
+.project h3{margin:0 0 8px}
+.badges{display:flex;gap:10px;flex-wrap:wrap}
+.badge{padding:6px 8px;border-radius:999px;background:rgba(255,255,255,0.03);font-size:13px;color:var(--muted)}
+
+/* Skills ------------------------------------------------------- */
+.skills{grid-template-columns:repeat(3,1fr)}
+.skill-list{background:var(--card);padding:16px;border-radius:12px}
+
+/* Contact ------------------------------------------------------ */
+form{display:grid;gap:12px}
+input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.05);padding:12px;border-radius:10px;color:inherit}
+textarea{min-height:110px}
+
+/* Footer ------------------------------------------------------- */
+footer{margin-top:18px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;align-items:center}
+
+/* Utilities ---------------------------------------------------- */
+.center{display:grid;place-items:center}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+
+/* Responsive --------------------------------------------------- */
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .projects{grid-template-columns:1fr}
+  .skills{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:520px){
+  body{padding:18px}
+  header{flex-direction:column;align-items:flex-start;gap:12px}
+  nav{width:100%;justify-content:space-between}
+  .skills{grid-template-columns:1fr}
+}
+
+/* small interactions ------------------------------------------- */
+.float{transform-origin:center;transition:transform .28s ease,box-shadow .28s ease}
+.float:hover{transform:translateY(-6px) scale(1.01);box-shadow:0 12px 40px rgba(0,0,0,0.6)}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">VB</div>
+        <div>
+          <div style="font-weight:700">Vanisha Banu M</div>
+          <div class="small muted">student</div>
+        </div>
+      </div><nav>
+    <a class="btn" href="#projects">Projects</a>
+    <a class="btn" href="#skills">Skills</a>
+    <a class="btn" href="#contact">Contact</a>
+    <a class="btn primary" href="#contact">Hire me</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-left float">
+      <h1>Hi — I'm <span class="accent">Vanisha Banu M</span></h1>
+      <p class="lead">I build fast, accessible, and delightful experiences on the web. Currently focused on React, design systems, and developer tooling.</p>
+
+      <div class="cta-row">
+        <a class="btn primary" href="#projects">See my work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+
+      <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+        <div class="small muted">Based in</div>
+        <div class="badge">City, Country</div>
+        <div class="small muted">•</div>
+        <div class="small muted">Available for remote</div>
+      </div>
+    </div>
+
+    <aside class="profile-card float">
+      <div class="avatar">VB</div>
+      <div class="profile-info">
+        <div style="font-weight:700">Vanisha Banu M</div>
+        <small class="muted">BCA</small>
+        <div style="margin-top:10px" class="small muted">an enthusiastic student </div>
+
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <a class="btn" href="#projects">Projects</a>
+          <a class="btn" href="vanishabanu341@gmail.com">Email</a>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <section id="projects">
+    <div class="section-title">
+      <h2 style="margin:0">Selected projects</h2>
+    </div>
+
+    <div class="grid projects">
+      <article class="project float">
+        <h3>Project One — Portfolio</h3>
+        <p class="muted small">A Portfolio with html, CSS, JavaScript </p>
+        <div style="margin-top:10px" class="badges">
+          <span class="badge">html</span>
+          <span class="badge">CSS</span>
+          <span class="badge">JavaScript</span>
+        </div>
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <a class="btn" href="#">Live</a>
+          <a class="btn" href="#">Source</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-title">
+      <h2 style="margin:0">Skills</h2>
+    </div>
+
+    <div class="grid skills">
+      <div class="skill-list float">
+        <h4 style="margin:0 0 8px">Languages</h4>
+        <div class="badges">
+          <span class="badge">JavaScript</span>
+          <span class="badge">HTML</span>
+          <span class="badge">CSS</span>
+        </div>
+      </div>
+
+      <div class="skill-list float">
+        <h4 style="margin:0 0 8px">Tools</h4>
+        <div class="badges">
+          <span class="badge">Git</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-title">
+      <h2 style="margin:0">Contact</h2>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 360px;gap:18px">
+      <div>
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <input type="email" id="email" placeholder="Email" required />
+          <input type="text" id="subject" placeholder="Subject" />
+          <textarea id="message" placeholder="Message" required></textarea>
+          <div style="display:flex;gap:10px">
+            <button class="btn primary" type="submit">Send message</button>
+            <button class="btn" type="button" id="clearBtn">Clear</button>
+          </div>
+          <div id="formMsg" class="small muted" style="margin-top:8px"></div>
+        </form>
+      </div>
+
+      <aside class="profile-card">
+        <div>
+          <div style="font-weight:700">Get in touch</div>
+          <div class="small muted">vanishabanu341@gmail.com</div>
+          <div class="small muted" style="margin-top:10px">Follow me</div>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <a class="btn" href="https://github.com/vanishabanu341-web">GitHub</a>
+            <a class="btn" href="https://www.instagram.com/itz_me_banu_308?igsh=MTFjc204aDlpZGc1bA==">Instagram</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+  </section>
+</main>
+
+<footer>
+  <div>© <span id="year"></span> Vanisha Banu M</div>
+  <div class="small muted">Built with ❤️ • HTML • CSS • JS</div>
+</footer>
+
+  </div>  <script>
+    // small utilities
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Contact form: no-backend demo. Replace with your API endpoint.
+    const form = document.getElementById('contactForm');
+    const formMsg = document.getElementById('formMsg');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = {
+        name: document.getElementById('name').value.trim(),
+        email: document.getElementById('email').value.trim(),
+        subject: document.getElementById('subject').value.trim(),
+        message: document.getElementById('message').value.trim(),
+      };
+
+      // Basic validation
+      if(!data.name || !data.email || !data.message){
+        formMsg.textContent = 'Please fill the required fields.';
+        return;
+      }
+
+      // Demo behaviour: show message and clear
+      formMsg.textContent = 'Pretend-sending...';
+      setTimeout(() => {
+        formMsg.textContent = 'Message sent — thank you! (Demo only)';
+        form.reset();
+      }, 800);
+
+      // TODO: replace with fetch() to your email/API endpoint
+    });
+
+    document.getElementById('clearBtn').addEventListener('click', () => {
+      form.reset(); formMsg.textContent = '';
+    });
+
+    // Optional: keyboard shortcut to focus contact form (press "c")
+    window.addEventListener('keydown', (e) => {
+      if(e.key === 'c' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA'){
+        document.getElementById('name').focus();
+      }
+    });
+  </script></body>
+</html>
